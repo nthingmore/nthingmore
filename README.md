@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="https://i.pinimg.com/originals/f3/63/1f/f3631fb19a1d7894ed2083c58f29d44d.gif" width="900">
+  <img src="https://i.pinimg.com/736x/5c/b3/df/5cb3df169e4be3536d193dfc6119cbbd.jpg" width="900">
 </p>
