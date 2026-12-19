@@ -3,25 +3,22 @@
 <div align="center">
 
 <p>
-<sub>⸝⸝</sub> &nbsp;&nbsp; <sup>⋆ㅤ˚ㅤㅤ࿔ㅤ</sup> <b><big>Ი𐑼ㅤ ᛝㅤ ♯ㅤ</big></b> &nbsp;&nbsp; <code>tillaholic</code> &nbsp; <sup>ㅤ𓏲ㅤ ๋࣭ㅤ ࣪˖🎐</sup><br>
-<sub><b>no</b> &nbsp; <code>dni</code> &nbsp; 16iwc</sub> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <sup>⢏⢢⣀⡔⡹</sup>
+🎀
 </p>
 
 <p>
-<sup>ㅤ ᕱ ᕱㅤ ❛ㅤ.ㅤ ۫ㅤ · ♡</sup><br>
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Redaction+50&pause=1000&color=F791AA&center=true&vCenter=true&repeat=false&width=320&height=42&lines=I+love+you%2C+i+do" alt="Typing SVG" /></a><br>
-<sub>༘ㅤ⋆ㅤ</sub>
+<sup>·</sup> ︵ㅤ︵ &nbsp;&nbsp;&nbsp;&nbsp; ℯ &nbsp; <sub>·</sub> &nbsp;&nbsp;&nbsp; <sub>⸝⸝</sub><br><br>
+<sup>ㅤ</sup> &nbsp;&nbsp; <sub>◦</sub> &nbsp;&nbsp; <sup>·</sup> 岂 &nbsp; <sub>.</sub> &nbsp;&nbsp;&nbsp; ( i live, so i love )<br><br>
+☆<sup>"</sup> &nbsp; <sub>.</sub> &nbsp;&nbsp;&nbsp; ℒ &nbsp; <sup>◡</sup> &nbsp; <sub>.</sub> &nbsp;&nbsp;&nbsp; 🍙 &nbsp; <sub>〰</sub><br><br>
+爱 &nbsp; ◦ &nbsp; <sup>◦</sup> &nbsp;&nbsp; <sub>‿</sub>mbti. &nbsp;&nbsp; <sup>⋆ㅤ˚</sup> &nbsp; <sub>''·</sub>
 </p>
 
 <p>
-<sup>•</sup> &nbsp; <sub>•</sub> &nbsp; • &nbsp; <sup>•</sup> &nbsp; • &nbsp; <sub>•</sub> &nbsp; • &nbsp; <sup>•</sup> &nbsp; <sub>•</sub>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Redaction+50&pause=1000&color=F791AA&center=true&vCenter=true&repeat=false&width=320&height=42&lines=I+love+you%2C+i+do" alt="Typing SVG" /></a>
 </p>
 
 <p>
-<sub>⚞`⎚⩊⎚´⚟</sub> &nbsp;&nbsp; <a href="https://happibunniribbon.neocities.org/">info</a> &nbsp; <sup>ㅤ𝄞ㅤ⋆ㅤ ݁♪ ㅤ.ㅤ</sup> &nbsp; <a href="https://github.com/dawnsummer">twin</a> &nbsp;&nbsp; <sup>☘︎ ݁˖⭑</sup><br><br>
-sign &nbsp; <code>my</code> &nbsp; <a href="https://echosofheliaddotcom.atabook.org/">ilibook</a> &nbsp;&nbsp; <sub>(ㅤ˶ㅤˆㅤ꒳ㅤˆㅤ˵ㅤ)"</sub>
+<a href="https://happibunniribbon.neocities.org/">info</a> &nbsp; ⋆ &nbsp; <a href="https://github.com/dawnsummer">twin</a> &nbsp; ⋆ &nbsp; <a href="https://echosofheliaddotcom.atabook.org/">ilibook</a> &nbsp;&nbsp; <img align="absmiddle" height="160" alt="image" src="https://github.com/user-attachments/assets/6d889ec9-f48e-4817-a691-ee0cb6dc8953" />
 </p>
 
 </div>
-
-<img height="160" alt="image" src="https://github.com/user-attachments/assets/6d889ec9-f48e-4817-a691-ee0cb6dc8953" /> 
