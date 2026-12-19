@@ -10,7 +10,7 @@
 <sup>·</sup> ︵ㅤ︵ &nbsp;&nbsp;&nbsp;&nbsp; ℯ &nbsp; <sub>·</sub> &nbsp;&nbsp;&nbsp; <sub>⸝⸝</sub><br><br>
 <sup>ㅤ</sup> &nbsp;&nbsp; <sub>◦</sub> &nbsp;&nbsp; <sup>·</sup> 岂 &nbsp; <sub>.</sub> &nbsp;&nbsp;&nbsp; ( i live, so i love )<br><br>
 ☆<sup>"</sup> &nbsp; <sub>.</sub> &nbsp;&nbsp;&nbsp; ℒ &nbsp; <sup>◡</sup> &nbsp; <sub>.</sub> &nbsp;&nbsp;&nbsp; 🍙 &nbsp; <sub>〰</sub><br><br>
-爱 &nbsp; ◦ &nbsp; <sup>◦</sup> &nbsp;&nbsp; <sub>‿</sub>mbti. &nbsp;&nbsp; <sup>⋆ㅤ˚</sup> &nbsp; <sub>''·</sub>
+爱 &nbsp; ◦ &nbsp; <sup>◦</sup> &nbsp;&nbsp; <sub>‿</sub>istp. &nbsp;&nbsp; <sup>⋆ㅤ˚</sup> &nbsp; <sub>''·</sub>
 </p>
 
 <p>
