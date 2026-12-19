@@ -23,3 +23,5 @@ sign &nbsp; <code>my</code> &nbsp; <a href="https://echosofheliaddotcom.atabook.
 </p>
 
 </div>
+
+<img height="160" alt="image" src="https://github.com/user-attachments/assets/6d889ec9-f48e-4817-a691-ee0cb6dc8953" /> 
