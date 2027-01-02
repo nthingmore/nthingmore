@@ -1,6 +1,6 @@
 
 
-<img src="https://i.pinimg.com/736x/ab/95/1e/ab951e6409d1f60fb8a2621a264fcb98.jpg" alt="" width="900" />
+<img src="https://i.pinimg.com/736x/ab/95/1e/ab951e6409d1f60fb8a2621a264fcb98.jpg" alt="" width="700" />
 <p align="left">
 
 <p>
@@ -13,7 +13,7 @@
 </p>
 <br clear="both" />
 
-<img src="https://i.pinimg.com/736x/b6/a9/34/b6a934a7d3ee0da228ff7c99877390c2.jpg" alt="" width="900" />
+<img src="https://i.pinimg.com/736x/b6/a9/34/b6a934a7d3ee0da228ff7c99877390c2.jpg" alt="" width="700" />
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Lovers+Quarrel&size=32&pause=1000&color=F7E1C5&repeat=false&width=435&lines=Click+on+these+stamps+%F0%93%82%83+%E0%A3%AA+%E2%8B%86+%E2%B8%9D%E2%B8%9D+%CB%9A++%E0%BC%98++" alt="Typing SVG" /></a>
 
