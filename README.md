@@ -5,10 +5,10 @@
 
 <p>
   <a href="https://git.io/typing-svg">
-    <img align="left" src="https://readme-typing-svg.demolab.com?font=Ballet&size=42&letterSpacing=1px&duration=3500&pause=1000&delay=0&color=CCF7DE&width=280&height=65&lines=Do+you..%3F+%E2%99%A1" alt="Do you" />
+    <img align="left" src="https://readme-typing-svg.demolab.com?font=Ballet&size=43&letterSpacing=1px&duration=3500&pause=1000&delay=0&color=CCF7DE&center=true&width=350&height=65&lines=Do+you..%3F+%E2%99%A1" alt="Do you" />
   </a>
   <a href="https://git.io/typing-svg">
-    <img align="right" src="https://readme-typing-svg.demolab.com?font=Ballet&size=42&letterSpacing=1px&duration=3500&pause=1000&delay=0&color=F7D4EE&width=280&height=65&lines=I+love+you.+%E2%9D%A4%EF%B8%8E" alt="I love you" />
+    <img align="right" src="https://readme-typing-svg.demolab.com?font=Ballet&size=43&letterSpacing=1px&duration=3500&pause=1000&delay=0&color=F7D4EE&width=350&height=65&lines=I+love+you.+%E2%9D%A4%EF%B8%8E" alt="I love you" />
   </a>
 </p>
 <br clear="both" />
